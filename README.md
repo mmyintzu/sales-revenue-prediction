@@ -59,7 +59,7 @@ A retail company wants to answer two questions:
 
 ## 🔬 Method
 1. **Data cleaning** — removed duplicates; filled missing values with the median (inside the pipeline to avoid data leakage)
-2. **Exploratory analysis** — distributions, correlation heatmap, scatter and box plots
+2. **Exploratory analysis** — revenue distribution and correlation heatmap
 3. **Feature engineering** — one-hot encoding of `Region` (dropping one category to avoid the dummy-variable trap)
 4. **Modeling** — scikit-learn `Pipeline` → `LinearRegression`, 80/20 train-test split
 5. **Evaluation** — R², MAE, RMSE, baseline comparison, 5-fold cross-validation
